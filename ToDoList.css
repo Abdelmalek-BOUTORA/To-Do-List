@@ -13,7 +13,13 @@ button {
 }
 li {
     margin: 10px;
+    padding-left: 0;
 }
 li button {
     padding: 5px 10px;
 }
+#liste {
+    margin-left: 29em;
+    margin-top: 16px;
+    text-align: left;
+  }
